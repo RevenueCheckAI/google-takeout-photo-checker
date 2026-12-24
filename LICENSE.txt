@@ -1,0 +1,1 @@
+Public source for inspection and local testing. No additional license is granted for the original application code. Any third-party libraries retain their respective licenses.
